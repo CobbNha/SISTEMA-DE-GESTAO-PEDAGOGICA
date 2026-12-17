@@ -1,21 +1,19 @@
-# dependencies
-/node_modules
-/.pnp
-.pnp.*
+# Dependencies
+node_modules/
 
-# tests and builds
-/coverage
-/.next/
-/out/
-/build/
+# Build output
+dist/
+coverage/
 
-# local environment files
-.env*
+# Local environment files
+.env
+.env.*
 !.env.example
 
-# deployment
-.vercel
+# Deployment and logs
+.vercel/
+npm-debug.log*
 
-# TypeScript
-*.tsbuildinfo
-next-env.d.ts
+# Editor and OS files
+.DS_Store
+.vscode/
